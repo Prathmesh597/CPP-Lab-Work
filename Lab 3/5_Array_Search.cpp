@@ -1,0 +1,10 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+    int arr[10];
+    cout << "Enter elements in array: ";
+    for(){
+        
+    }
+}
